@@ -1,0 +1,211 @@
+[
+    {
+        "id": 1,
+        "title": "The Witcher 3: Wild Hunt",
+        "price": 124.99,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+        "description": "Epicka gra RPG osadzona w świecie fantasy, gdzie jako Geralt z Rivii szukasz dziecka z proroctwa w świecie wyniszczonym wojną.",
+        "releaseDate": "2015-05-19",
+        "developer": "CD Projekt Red",
+        "publisher": "CD Projekt"
+    },
+    {
+        "id": 2,
+        "title": "Elden Ring",
+        "price": 249.00,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg",
+        "description": "Wymagająca gra action-RPG stworzona we współpracy z George'em R.R. Martinem. Przemierzaj Ziemie Pomiędzy i zostań Eldeńskim Władcą.",
+        "releaseDate": "2022-02-25",
+        "developer": "FromSoftware",
+        "publisher": "Bandai Namco"
+    },
+    {
+        "id": 3,
+        "title": "Cyberpunk 2077",
+        "price": 199.00,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
+        "description": "Otwarty świat w futurystycznym Night City, gdzie walczysz o przetrwanie jako najemnik V, posiadający prototypowy wszczep dający nieśmiertelność.",
+        "releaseDate": "2020-12-10",
+        "developer": "CD Projekt Red",
+        "publisher": "CD Projekt"
+    },
+    {
+        "id": 4,
+        "title": "Grand Theft Auto V",
+        "price": 120.00,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900.jpg",
+        "description": "Trzech przestępców łączy siły, by dokonać serii zuchwałych napadów w Los Santos, mieście pełnym możliwości i niebezpieczeństw.",
+        "releaseDate": "2013-09-17",
+        "developer": "Rockstar North",
+        "publisher": "Rockstar Games"
+    },
+    {
+        "id": 5,
+        "title": "Red Dead Redemption 2",
+        "price": 249.00,
+        "platform": "PC / PS4 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+        "description": "Epicka opowieść o życiu wyjętych spod prawa na Dzikim Zachodzie u schyłku ery rewolwerowców. Arthur Morgan musi wybrać między lojalnością a własnymi ideałami.",
+        "releaseDate": "2018-10-26",
+        "developer": "Rockstar Studios",
+        "publisher": "Rockstar Games"
+    },
+    {
+        "id": 6,
+        "title": "Minecraft",
+        "price": 100.00,
+        "platform": "Wszystkie",
+        "image": "https://www.minecraft.net/content/dam/games/minecraft/key-art/Games_Subnav_Minecraft-300x465.jpg",
+        "description": "Sandboxowa gra o budowaniu z klocków i przetrwaniu w nieskończonym, generowanym proceduralnie świecie.",
+        "releaseDate": "2011-11-18",
+        "developer": "Mojang Studios",
+        "publisher": "Xbox Game Studios"
+    },
+    {
+        "id": 7,
+        "title": "Baldur's Gate 3",
+        "price": 249.00,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg",
+        "description": "Głęboka gra RPG osadzona w zapomnianych krainach, oferująca niespotykaną swobodę wyboru i turowy system walki.",
+        "releaseDate": "2023-08-03",
+        "developer": "Larian Studios",
+        "publisher": "Larian Studios"
+    },
+    {
+        "id": 8,
+        "title": "God of War Ragnarök",
+        "price": 299.00,
+        "platform": "PS5 / PS4 / PC",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/library_600x900.jpg",
+        "description": "Kratos i Atreus wyruszają w podróż przez dziewięć światów w poszukiwaniu odpowiedzi, podczas gdy armie Asgardu przygotowują się do bitwy.",
+        "releaseDate": "2022-11-09",
+        "developer": "Santa Monica Studio",
+        "publisher": "Sony Interactive Ent."
+    },
+    {
+        "id": 9,
+        "title": "Zelda: Tears of the Kingdom",
+        "price": 289.00,
+        "platform": "Switch",
+        "image": "https://assets.nintendo.com/image/upload/f_auto/q_auto/dpr_1.5/c_scale,w_400/ncom/en_US/games/switch/t/the-legend-of-zelda-tears-of-the-kingdom-switch/hero",
+        "description": "Link odkrywa tajemnice podniebnych wysp i mrocznych podziemi Hyrule, korzystając z nowych mocy budowania.",
+        "releaseDate": "2023-05-12",
+        "developer": "Nintendo EPD",
+        "publisher": "Nintendo"
+    },
+    {
+        "id": 10,
+        "title": "Hades",
+        "price": 99.00,
+        "platform": "Wszystkie",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg",
+        "description": "Dynamiczny roguelike, w którym jako Zagreus rzucasz wyzwanie bogu zmarłych, by uciec z mroków Podziemia.",
+        "releaseDate": "2020-09-17",
+        "developer": "Supergiant Games",
+        "publisher": "Supergiant Games"
+    },
+    {
+        "id": 11,
+        "title": "Counter-Strike 2",
+        "price": 0.00,
+        "platform": "PC",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
+        "description": "Następca legendarnego CS:GO, definiujący na nowo strzelanki taktyczne dzięki zaawansowanej symulacji dymu i fizyki.",
+        "releaseDate": "2023-09-27",
+        "developer": "Valve Corporation",
+        "publisher": "Valve"
+    },
+    {
+        "id": 12,
+        "title": "League of Legends",
+        "price": 0.00,
+        "platform": "PC",
+        "image": "https://images.igdb.com/igdb/image/upload/t_cover_big/co254s.jpg",
+        "description": "Rywalizacyjna gra MOBA, w której dwie drużyny po 5 graczy walczą o zniszczenie bazy przeciwnika.",
+        "releaseDate": "2009-10-27",
+        "developer": "Riot Games",
+        "publisher": "Riot Games"
+    },
+    {
+        "id": 13,
+        "title": "Stardew Valley",
+        "price": 54.00,
+        "platform": "Wszystkie",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg",
+        "description": "Ucieknij od zgiełku miasta na wieś i odrestauruj podupadłą farmę swojego dziadka.",
+        "releaseDate": "2016-02-26",
+        "developer": "ConcernedApe",
+        "publisher": "ConcernedApe"
+    },
+    {
+        "id": 14,
+        "title": "Doom Eternal",
+        "price": 169.00,
+        "platform": "PC / PS / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/782330/library_600x900.jpg",
+        "description": "Zostań Slayerem i powstrzymaj inwazję piekieł na Ziemię w najszybszej i najbardziej krwawej strzelance ostatnich lat.",
+        "releaseDate": "2020-03-20",
+        "developer": "id Software",
+        "publisher": "Bethesda Softworks"
+    },
+    {
+        "id": 15,
+        "title": "Alan Wake 2",
+        "price": 215.00,
+        "platform": "PC / PS5 / Xbox",
+        "image": "https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg",
+        "description": "Mroczny thriller psychologiczny łączący losy uwięzionego pisarza i agentki FBI badającej rytualne morderstwa.",
+        "releaseDate": "2023-10-27",
+        "developer": "Remedy Entertainment",
+        "publisher": "Epic Games Publishing"
+    },
+    {
+        "id": 16,
+        "title": "Resident Evil 4",
+        "price": 179.00,
+        "platform": "PC / PS / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+        "description": "Odświeżona wersja kultowego horroru, w którym Leon S. Kennedy musi uratować córkę prezydenta z rąk tajemniczej sekty.",
+        "releaseDate": "2023-03-24",
+        "developer": "Capcom",
+        "publisher": "Capcom"
+    },
+    {
+        "id": 17,
+        "title": "Starfield",
+        "price": 299.00,
+        "platform": "PC / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1716740/library_600x900.jpg",
+        "description": "Epicka przygoda w kosmosie od twórców Skyrima, pozwalająca na dowolną eksplorację tysięcy planet.",
+        "releaseDate": "2023-09-06",
+        "developer": "Bethesda Game Studios",
+        "publisher": "Bethesda Softworks"
+    },
+    {
+        "id": 18,
+        "title": "Diablo IV",
+        "price": 279.00,
+        "platform": "PC / PS / Xbox",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344520/library_600x900.jpg",
+        "description": "Mroczne action-RPG, w którym mierzysz się z powracającą do Sanktuarium Lilit w niekończącej się walce dobra ze złem.",
+        "releaseDate": "2023-06-05",
+        "developer": "Blizzard Entertainment",
+        "publisher": "Blizzard Entertainment"
+    },
+    {
+        "id": 19,
+        "title": "Horizon Forbidden West",
+        "price": 169.00,
+        "platform": "PS5 / PS4 / PC",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2420110/library_600x900.jpg",
+        "description": "Aloy wyrusza na Zakazany Zachód, by odkryć przyczynę tajemniczej plagi i stawić czoła nowym, mechanicznym bestiom.",
+        "releaseDate": "2022-02-18",
+        "developer": "Guerrilla Games",
+        "publisher": "Sony Interactive Ent."
+    }
+]
