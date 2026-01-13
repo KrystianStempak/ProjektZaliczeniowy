@@ -252,3 +252,23 @@ h1, h2 {
     background: #444; color: white; border: none; padding: 5px 10px;
     border-radius: 4px; cursor: pointer; margin-left: 10px;
 }
+.search-container {
+    margin-bottom: 25px;
+}
+
+#search-input {
+    width: 100%;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    border: 2px solid #333;
+    background-color: #1e1e1e;
+    color: #fff;
+    border-radius: 8px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#search-input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 15px rgba(142, 68, 173, 0.3);
+}

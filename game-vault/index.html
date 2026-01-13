@@ -32,15 +32,33 @@
     <div class="layout">
         <main>
             <h1>Katalog Gier</h1>
+
+            <div class="search-container" style="display: flex; gap: 10px;">
+                <input type="text" id="search-input" placeholder="🔍 Szukaj gry..." style="flex: 3;">
+                
+                <select id="sort-select" style="flex: 1; padding: 15px; background: #1e1e1e; color: white; border: 2px solid #333; border-radius: 8px;">
+                    <option value="default">Domyślnie</option>
+                    <option value="price-asc">Cena: rosnąco</option>
+                    <option value="price-desc">Cena: malejąco</option>
+                    <option value="az">Nazwa: A-Z</option>
+                </select>
+            </div>
+
             <div id="games-grid" class="grid-container">
                 </div>
+
         </main>
 
         <aside>
             <h2>Twoja Biblioteka</h2>
             <ul id="library-list">
-                <li class="empty-msg">Twoja biblioteka jest pusta.</li>
+                <li class="empty-msg">Biblioteka pusta.</li>
             </ul>
+            
+            <div style="margin-top: 20px; border-top: 1px solid #333; padding-top: 15px;">
+                <span>Wartość konta: </span>
+                <strong id="total-value" style="color: #2ecc71; font-size: 1.2rem;">0.00 zł</strong>
+            </div>
         </aside>
     </div>
 
